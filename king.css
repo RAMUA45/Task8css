@@ -1,0 +1,473 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+.rohit{
+background:#3f0c34;
+color:white;
+display:flex;
+justify-content:space-between;
+padding:12px 70px;
+}
+
+.rohit a{
+color:white;
+text-decoration:none;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 70px;
+background:white;
+}
+
+.logo{
+font-size:35px;
+font-weight:bold;
+color:#ee11a4;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:35px;
+}
+
+nav a{
+text-decoration:none;
+color:#333;
+font-weight:600;
+}
+
+button{
+background:#d70899;
+color:white;
+border:none;
+padding:14px 30px;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+}
+
+.hitman{
+height:90vh;
+background: linear-gradient(black);
+background:url("./index.jpg") center/cover no-repeat;
+display:flex;
+align-items:center;
+}
+
+.virat{
+margin-left:80px;
+color:white;
+}
+
+.virat h3{
+font-size:35px;
+margin-bottom:20px;
+}
+
+.virat h1{
+font-size:80px;
+margin-bottom:20px;
+}
+
+.virat p{
+font-size:20px;
+margin-bottom:30px;
+width:500px;
+}
+
+.virat a{
+display:inline-block;
+padding:15px 35px;
+background:#b3ec0a;
+color:white;
+text-decoration:none;
+border-radius:8px;
+}
+
+.sky{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    margin: 30px;
+}
+
+.king{
+    width:300px;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.king:hover{
+    transform:translateY(-10px);
+}
+
+
+.king h2{
+    margin-bottom:15px;
+}
+
+.king p{
+    color:#666;
+    margin-bottom:20px;
+    line-height:1.6;
+}
+
+button{
+    padding:10px 20px;
+    border:2px solid #da128e;
+    background:white;
+    color:#e813a8;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#d312a0;
+    color:white;
+}
+
+.about{
+    width:90%;
+    margin:50px auto;
+    display:flex;
+    gap:40px;
+}
+
+.left{
+    width:50%;
+    position: relative;
+}
+
+.right{
+    width:50%;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
+.grid img{
+    width:100%;
+    height:220px;
+    border-radius:10px;
+}
+
+.logo-card{
+    width: 180px;
+    height: 180px;
+    background: white;
+    border-radius: 15px;
+    text-align: center;
+    padding: 20px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin-top: -90px;
+    margin-left: -90px;
+}
+
+.logo-card img{
+    width:70px;
+}
+
+.logo-card h2{
+    color:#e60ea5;
+    margin-top:10px;
+}
+
+.right h5{
+    color:#ed209b;
+    margin-bottom:10px;
+}
+
+.right h1{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.right span{
+    color:#e112ae;
+}
+
+.right p{
+    color:#666;
+    line-height:28px;
+    margin-bottom:20px;
+}
+
+.right ul{
+    list-style:none;
+}
+
+.right ul li{
+    margin:12px 0;
+    font-size:17px;
+}
+
+.right ul li i{
+    color:#004aad;
+    margin-right:10px;
+}
+
+.features-list{
+    list-style:none;
+    padding:0;
+}
+
+.features-list li{
+    position:relative;
+    padding-left:35px;
+    margin:15px 0;
+    font-size:18px;
+}
+
+.features-list li::before{
+    content:"\2714";
+    position:absolute;
+    left:0;
+    top:0;
+    width:22px;
+    height:22px;
+    background:#da1b84;
+    color:white;
+    text-align:center;
+    line-height:22px;
+    border-radius:60px;
+
+}
+
+
+.icon{
+    width:50px;
+    height:50px;
+    background:#f323b4;
+    color:white;
+    border-radius:50%;
+    text-align:center;
+    line-height:50px;
+    font-size:20px;
+}
+
+.pandya{
+    background:#cb1284;
+    color:white;
+    border:none;
+    padding:12px 30px;
+    border-radius:8px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.footer{
+background:#260721;
+padding:70px;
+color:#fff;
+}
+
+.dhoni{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:60px;
+}
+
+.dhoni h1{
+font-size:55px;
+}
+
+.siraj{
+display:flex;
+gap:15px;
+}
+
+.siraj input{
+width:320px;
+height:55px;
+padding:15px;
+border:none;
+outline:none;
+border-radius:5px;
+font-size: large;
+}
+
+.siraj button{
+width:150px;
+height:55px;
+background:#ff0d9a;
+color:#fff;
+border:none;
+border-radius:5px;
+cursor:pointer;
+font-size:16px;
+}
+
+.footer-row{
+display:grid;
+grid-template-columns:2fr 1fr 1.5fr 1fr;
+gap:40px;
+}
+
+
+.social{
+margin-top:25px;
+}
+
+.social a{
+display:inline-flex;
+justify-content:center;
+align-items:center;
+width:42px;
+height:42px;
+border:2px solid #ff0d96;
+border-radius:50%;
+text-decoration:none;
+color:#ff0dc3;
+margin-right:10px;
+}
+
+.links h2,
+.posts h2,
+.contact h2{
+margin-bottom:25px;
+font-size:30px;
+}
+
+.links ul{
+list-style:none;
+padding:0;
+}
+
+.links li{
+margin-bottom:18px;
+}
+
+.posts .post{
+display:flex;
+align-items:center;
+gap:15px;
+margin-bottom:25px;
+}
+
+.posts .post img{
+width:85px;
+height:85px;
+border-radius:6px;
+object-fit:cover;
+}
+
+.posts .post h4{
+font-size:18px;
+margin-bottom:8px;
+color:#fff;
+}
+
+.posts .post p{
+font-size:14px;
+color:#ff0dba;
+}
+
+.contact p{
+margin-bottom:18px;
+font-size:16px;
+line-height:28px;
+color:#d8d8d8;
+}
+
+.links li{
+transition:.3s;
+cursor:pointer;
+}
+
+.links li:hover{
+color:#ff0ddb;
+padding-left:8px;
+}
+
+.siraj button:hover{
+background:#cc009c;
+}
+
+.social a:hover{
+background:#ff0d92;
+color:#fff;
+}
+
+.footer::after{
+content:"";
+display:block;
+margin-top:50px;
+border-top:1px solid rgba(255,255,255,.2);
+}
+
+.copy{
+text-align:center;
+padding-top:25px;
+font-size:15px;
+color:#ccc;
+}
+
+.footer-row div{
+min-width:0;
+}
+
+.post{
+transition:.3s;
+}
+
+.post:hover{
+transform:translateX(8px);
+}
+
+.dhoni input:focus{
+border:2px solid #ff0dcf;
+outline:none;
+}
+
+.bhuvi{
+    border:none;
+    border-top:1px solid #ff0db6;
+    margin-top:40px;
+    margin-bottom:20px;
+}
+
+.shami{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding-bottom:10px;
+}
+
+.shami p{
+    color:#fff;
+    font-size:15px;
+}
+
+.gill{
+    display:flex;
+    gap:25px;
+}
+
+.gill a{
+    text-decoration:none;
+    color:#fff;
+    font-size:15px;
+    transition:.3s;
+}
+
+.gill a:hover{
+    color:#ff0dd7;
+}
